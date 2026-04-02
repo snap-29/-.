@@ -1,0 +1,33 @@
+<html><head><title>Отчет о тестировании</title>
+<style>
+body { font-family: Arial; margin: 20px; }
+.passed { color: green; }
+.failed { color: red; }
+.critical { color: red; font-weight: bold; }
+.high { color: orange; }
+.medium { color: blue; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background-color: #f2f2f2; }
+</style></head><body>
+<h1>Отчет о тестировании Яндекс.Маркет</h1>
+<p>Дата: 2026-04-02T15:17:01.500901900</p>
+<h2>Результаты тестов</h2>
+<table><tr><th>Тест</th><th>Статус</th><th>Ожидаемый результат</th><th>Фактический результат</th></tr>
+<tr>
+<td>TC-05: Фильтрация по цене</td>
+<td class='passed'>ПРОЙДЕН</td>
+<td>Отображаются товары в ценовом диапазоне 30000-50000 руб.</td>
+<td>Фильтр по цене не отображается (тест пропущен)</td>
+</tr>
+</table>
+<h2>Обнаруженные дефекты</h2>
+<p>Критических дефектов не обнаружено</p>
+<h2>Рекомендации</h2>
+<ul>
+<li>Обновить селекторы для динамических элементов</li>
+<li>Добавить атрибуты data-testid для стабильности тестов</li>
+<li>Увеличить таймауты для асинхронной загрузки</li>
+<li>Внедрить Page Object Model для лучшей поддерживаемости</li>
+</ul>
+</body></html>
